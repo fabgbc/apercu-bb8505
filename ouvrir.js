@@ -30,7 +30,7 @@
       }else bytes=new Uint8Array(await response.arrayBuffer())
       return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.subarray(0,12)},key,bytes.subarray(12)))
     }
-    const show=JSON.parse(new TextDecoder().decode(await read('presentation.bin?v=573225ea0ebb')))
+    const show=JSON.parse(new TextDecoder().decode(await read('presentation.bin?v=164688e2792e')))
     document.title=show.title
     const style=document.createElement('style')
     style.textContent=show.css
